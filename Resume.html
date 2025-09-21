@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ประวัติย่อ — นักศึกษาสาขา Math & Computer</title>
+    <style>
+      :root{ --accent:#0ea5a4; --dark:#0f172a; --muted:#6b7280; --bg:#f8fafc; --card:#ffffff }
+      *{box-sizing:border-box}
+      body{margin:0;font-family: "Sarabun", "Noto Sans Thai", Roboto, Arial, sans-serif;background:var(--bg);color:var(--dark);-webkit-font-smoothing:antialiased}
+      .wrap{max-width:960px;margin:28px auto;padding:20px}
+      .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+      header{display:flex;gap:18px;align-items:center}
+      .avatar{width:110px;height:110px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:28px}
+      h1{margin:0;font-size:22px}
+      .muted{color:var(--muted);font-size:14px}
+
+      .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:18px}
+      .section + .section{margin-top:12px}
+      h2{margin:0 0 10px;font-size:15px}
+
+      .skills{display:flex;flex-wrap:wrap;gap:8px}
+      .skill{background:#ecfeff;color:#006b6a;padding:6px 10px;border-radius:999px;font-size:13px}
+
+      footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+      @media (max-width:880px){.grid{grid-template-columns:1fr}.avatar{width:86px;height:86px;font-size:20px}}
+
+      /* Print */
+      @media print{body{background:white} .wrap{box-shadow:none;margin:0} a:after{content:" (" attr(href) ")"}}
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" style="position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;">ข้ามไปยังเนื้อหา</a>
+    <div class="wrap">
+      <header class="card" role="banner">
+        <div class="avatar" aria-hidden="true"></div>
+        <div>
+          <h1>นางสาว นภัสสร แสงทอง</h1>
+          <div class="muted">สาขา Math & Computer, คณะวิทยาศาสตร์ประยุกต์<br>มหาวิทยาลัยพระนครพระเจ้าเกล้าเหนือ</div>
+          <div style="margin-top:8px" class="muted">Email: <a href="mailto:nphatsorn@example.com">nphatsorn@example.com</a> • โทรศัพท์: (+66) 9X-XXX-XXXX</div>
+        </div>
+      </header>
+
+  <main id="main" class="grid" role="main">
+        <section class="card section" aria-labelledby="profile">
+          <h2 id="profile">เกี่ยวกับฉัน</h2>
+          <p>ฉันเป็นนักศึกษาสาขา Math & Computer สนใจด้านการวิเคราะห์ข้อมูล การประมวลผลเชิงตัวเลข และการพัฒนาเว็บ โดยมีประสบการณ์ทำโปรเจคด้านการวิเคราะห์ข้อมูลจากชุดข้อมูลจริง และพัฒนาเว็บแอปเล็กๆ เพื่อใช้ในการแสดงผลข้อมูล</p>
+
+          <h2 style="margin-top:14px">การศึกษา</h2>
+          <div>
+            <strong>B.Sc. Math & Computer</strong>
+            <div class="muted">คณะวิทยาศาสตร์ประยุกต์, มหาวิทยาลัยพระนครพระเจ้าเกล้าเหนือ — 2023 — ปัจจุบัน (คาดว่าจะจบ 2027)</div>
+            <ul>
+              <li>วิชาที่เกี่ยวข้อง: แคลคูลัสเชิงเส้น, สถิติ, การเขียนโปรแกรม, โครงสร้างข้อมูล</li>
+            </ul>
+          </div>
+
+          <h2 style="margin-top:12px">ประสบการณ์โครงการ</h2>
+          <article>
+            <strong>โครงการวิเคราะห์ข้อมูลนักศึกษา</strong>
+            <div class="muted">มิ.ย. 2024 — ส.ค. 2024</div>
+            <p>รวบรวมและวิเคราะห์ชุดข้อมูลการลงทะเบียนนักศึกษา สร้างแผนภาพสรุปเชิงสถิติ และนำเสนอผลด้วย Dash/Plotly</p>
+          </article>
+
+          <article style="margin-top:8px">
+            <strong>เว็บแอปแสดงผลคะแนน</strong>
+            <div class="muted">ต.ค. 2024 — ธ.ค. 2024</div>
+            <p>พัฒนาเว็บแอปด้วย HTML/CSS/JavaScript และ Flask เป็น backend เพื่อให้ผู้ใช้สามารถอัปโหลด CSV และดูสถิติพื้นฐาน</p>
+          </article>
+        </section>
+
+        <aside class="card" role="complementary">
+          <div>
+            <h2>ทักษะ</h2>
+            <div class="skills">
+              <span class="skill">Python</span>
+              <span class="skill">JavaScript</span>
+              <span class="skill">HTML/CSS</span>
+              <span class="skill">SQL</span>
+              <span class="skill">NumPy</span>
+              <span class="skill">Pandas</span>
+            </div>
+
+            <h2 style="margin-top:12px">เครื่องมือ</h2>
+            <div class="muted">Git • Jupyter • Flask • Plotly • VS Code</div>
+
+            <h2 style="margin-top:12px">การนำเสนอ</h2>
+            <div class="muted">ภาษาไทย (พื้นเมือง) • ภาษาอังกฤษ (อ่าน/เขียน/สนทนาได้)</div>
+
+            <h2 style="margin-top:12px">ลิงก์</h2>
+            <div class="muted"><a href="#">Portfolio</a> • <a href="#">GitHub</a></div>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="muted" style="text-align:center;margin-top:18px">สามารถแก้ไขข้อมูลในไฟล์ <code>Resume.html</code> เพื่อปรับรายละเอียดให้ตรงกับประสบการณ์จริง</footer>
+    </div>
+  </body>
+</html>

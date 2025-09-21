@@ -1,15 +1,110 @@
 <!DOCTYPE html>
-<html>
+<html lang="th">
     <head>
-        <meta charset="utf-8"></meta>
-        <title> My first html example </title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Resume - Student Name</title>
+        <style>
+            :root{ --accent:#2b6cb0; --muted:#6b7280; --bg:#f7fafc; --card:#ffffff }
+            /* Reset */
+            *{box-sizing:border-box}
+            body{font-family:Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif; margin:0; background:var(--bg); color:#111}
+            a{color:var(--accent); text-decoration:none}
+            .container{max-width:900px; margin:28px auto; padding:20px}
+
+            /* Header */
+            .header{display:flex; gap:20px; align-items:center}
+            .avatar{width:110px; height:110px; border-radius:12px; background:linear-gradient(135deg,var(--accent),#38b2ac); display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:28px}
+            .nameBlock h1{margin:0; font-size:26px}
+            .nameBlock p{margin:6px 0 0; color:var(--muted)}
+
+            /* Layout */
+            .grid{display:grid; grid-template-columns:1fr 320px; gap:20px; margin-top:18px}
+            .card{background:var(--card); border-radius:10px; padding:18px; box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+
+            /* Sections */
+            h2{font-size:16px; margin:0 0 12px}
+            .meta{font-size:14px; color:var(--muted)}
+            .chips{display:flex; flex-wrap:wrap; gap:8px}
+            .chip{background:#eef2ff; color:var(--accent); padding:6px 10px; border-radius:999px; font-size:13px}
+
+            /* Responsive */
+            @media (max-width:800px){
+                .grid{grid-template-columns:1fr}
+                .avatar{width:86px; height:86px; font-size:20px}
+            }
+
+            /* Print rules */
+            @media print{
+                body{background:white; color:black}
+                .container{box-shadow:none; margin:0; padding:0}
+                .grid{grid-template-columns:1fr}
+                a:after{content:" (" attr(href) ")"}
+            }
+        </style>
     </head>
     <body>
-        <h1 style="color: red; text-align:center; background-color:aquamarine"> 
-            ทดสอบ ทดสอบ ทดสอบ Test Test Test Hello World!</h1>
-        
-        <div style="margin-top:1000px;"></div>
-        เเเเเเเเ
+        <a class="skip-link" href="#main" style="position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to content</a>
+        <div class="container">
+            <header class="header card" role="banner">
+                <div class="avatar" aria-hidden="true">SN</div>
+                <div class="nameBlock">
+                    <h1>Aknarin Rangma (เอกนรินทร์ หรั่งมา)</h1>
+                    <p class="meta">Computer Science student • University Name • Year</p>
+                    <p class="meta">Email: <a href="mailto:student@example.com">student@example.com</a> • Phone: <a href="tel:+66000000000">(+66) 000-000-000</a></p>
+                </div>
+            </header>
+
+            <main id="main" class="grid" role="main">
+                <section class="card" aria-labelledby="summary">
+                    <h2 id="summary">Summary</h2>
+                    <p>Motivated Computer Science student with coursework in algorithms, web development, and databases. Seeking internships and projects that let me apply full-stack development and data analysis skills to real-world problems.</p>
+
+                    <h2 style="margin-top:16px">Education</h2>
+                    <div>
+                        <strong>B.Sc. Computer Science</strong>
+                        <div class="meta">University Name — 2022 — Present (Expected 2026)</div>
+                        <ul>
+                            <li>Relevant coursework: Data Structures, Database Systems, Web Programming, Machine Learning</li>
+                        </ul>
+                    </div>
+
+                    <h2 style="margin-top:12px">Experience</h2>
+                    <article>
+                        <strong>Student Developer (Club/Project)</strong>
+                        <div class="meta">University Project • Jan 2024 — Apr 2024</div>
+                        <p>Built a web application to manage events using HTML, CSS, JavaScript and a small backend. Implemented authentication and responsive UI.</p>
+                    </article>
+
+                    <h2 style="margin-top:12px">Projects</h2>
+                    <ul>
+                        <li><strong>Portfolio Site</strong> — A responsive portfolio built with HTML/CSS/JS showcasing projects.</li>
+                        <li><strong>Data Visualizer</strong> — Python script that processes CSV data and produces interactive charts.</li>
+                    </ul>
+                </section>
+
+            <aside role="complementary">
+                    <div class="card">
+                        <h2>Skills</h2>
+                        <div class="chips" aria-hidden="false">
+                            <span class="chip">HTML</span>
+                            <span class="chip">CSS</span>
+                            <span class="chip">JavaScript</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">SQL</span>
+                            <span class="chip">Git</span>
+                        </div>
+
+                        <h2 style="margin-top:12px">Languages</h2>
+                        <p class="meta">Thai (native), English (professional)</p>
+
+                        <h2 style="margin-top:12px">Links</h2>
+                        <p class="meta"><a href="#">Portfolio</a> • <a href="#">GitHub</a> • <a href="#">LinkedIn</a></p>
+                    </div>
+                </aside>
+            </main>
+
+            <footer style="text-align:center; margin-top:18px; color:var(--muted); font-size:13px">Generated resume — edit details in <code>wedexamp01_0330560Hello.html</code></footer>
+        </div>
     </body>
-    
 </html>
